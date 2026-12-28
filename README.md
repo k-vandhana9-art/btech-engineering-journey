@@ -1,31 +1,22 @@
-🚀 My BTech Engineering Journey
+Hi, I'm Vandhana
 
-Welcome to my engineering journey!
+BTech 1st Year Student | CSM
 
-I'm a first-year BTech student exploring Computer Science, programming, technology and software development.
+I'm interested in programming, technology and software development.
 
-📚 Currently Learning
+Interests
+
+- Programming
+- Artificial Intelligence
+- Software Development
+
+Currently Learning
 
 - C Programming
-- Data Structures
 - Git and GitHub
-- Linux
-- VS Code
 
-🎯 My Goals
+Goals
 
-- Build real-world projects
+- Build projects
 - Participate in hackathons
 - Prepare for internships
-- Improve problem-solving skills
-- Explore new technologies
-
-💻 My Projects
-
-Projects will be added as I learn and build.
-
-🌱 My Learning Philosophy
-
-Learn → Practice → Build → Improve.
-
-This is just the beginning!
